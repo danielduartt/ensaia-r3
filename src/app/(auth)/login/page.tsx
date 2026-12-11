@@ -24,14 +24,14 @@ export default function LoginPage() {
         className="min-h-12 w-full rounded-xl border border-line bg-card px-3"
       />
       <Link
-        href="/inicio"
+        href="/ministerios"
         className="mt-3 flex min-h-12 items-center justify-center rounded-xl bg-accent font-semibold text-on-accent"
       >
         Receber código por e-mail
       </Link>
       <p className="my-3 text-center text-sm text-muted">ou</p>
       <Link
-        href="/inicio"
+        href="/ministerios"
         className="flex min-h-12 items-center justify-center rounded-xl border border-line bg-card font-semibold"
       >
         Entrar com Google
