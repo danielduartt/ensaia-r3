@@ -8,7 +8,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       <SideNav />
       <div className="mx-auto flex h-full w-full max-w-md flex-col lg:max-w-4xl">
         <TopBar />
-        <main className="flex-1 overflow-y-auto px-4 pb-7 lg:px-8">{children}</main>
+        <main className="flex-1 overflow-y-auto px-4 pb-7 [scrollbar-width:thin] lg:px-8">{children}</main>
         <BottomNav />
       </div>
     </div>

@@ -36,7 +36,7 @@ export default async function InicioPage() {
       <h1 className="mt-2 font-display text-2xl font-bold">Olá, {usuario.nome}</h1>
       <p className="text-muted">{dataPorExtenso(new Date())}</p>
 
-      <div className="grid gap-x-6 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-x-6 lg:grid-cols-2">
         <section>
           <SectionTitle>Próximo ensaio</SectionTitle>
           {proximoEnsaio ? <EventCard evento={proximoEnsaio} /> : <EmptyState>Nenhum ensaio marcado.</EmptyState>}
@@ -51,7 +51,7 @@ export default async function InicioPage() {
         </section>
       </div>
 
-      <div className="grid gap-x-6 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-x-6 lg:grid-cols-2">
         <section>
           <SectionTitle>Topo da fila de ensaio</SectionTitle>
           {topoDaFila.length > 0 ? (
