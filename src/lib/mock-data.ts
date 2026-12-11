@@ -23,14 +23,14 @@ export const membros: Membro[] = [
 ];
 
 export const musicas: Musica[] = [
-  { id: "s1", titulo: "Bondade de Deus", vocalistaId: "p1", tom: "G", status: "ensaiada", posicaoFila: null, links: { youtube: "#", spotify: "#", letra: "#", cifra: "#" } },
-  { id: "s2", titulo: "Grande é o Senhor", vocalistaId: "p2", tom: "D", status: "ensaiada", posicaoFila: null, links: { youtube: "#", letra: "#" } },
-  { id: "s3", titulo: "Ousado Amor", vocalistaId: "p3", tom: "A", status: "pendente", posicaoFila: 1, links: { youtube: "#", spotify: "#", letra: "#" } },
-  { id: "s4", titulo: "Tua Graça Me Basta", vocalistaId: "p1", tom: "E", status: "ensaiada", posicaoFila: null, links: { youtube: "#", spotify: "#", cifra: "#" } },
-  { id: "s5", titulo: "Deus de Promessas", vocalistaId: "p4", tom: "C", status: "pendente", posicaoFila: 2, links: { youtube: "#", letra: "#" } },
-  { id: "s6", titulo: "Oceanos", vocalistaId: "p3", tom: "D", status: "pendente", posicaoFila: 3, links: { youtube: "#", spotify: "#", letra: "#", cifra: "#" } },
-  { id: "s7", titulo: "Lugar Secreto", vocalistaId: "p5", tom: "G", status: "ensaiada", posicaoFila: null, links: { spotify: "#", letra: "#" } },
-  { id: "s8", titulo: "Rendido Estou", vocalistaId: "p2", tom: "B", status: "pendente", posicaoFila: 4, links: { youtube: "#" } },
+  { id: "s1", titulo: "Bondade de Deus", vocalistaId: "p1", tom: "G", bpm: 72, status: "ensaiada", posicaoFila: null, links: { youtube: "#", spotify: "#", letra: "#", cifra: "#" } },
+  { id: "s2", titulo: "Grande é o Senhor", vocalistaId: "p2", tom: "D", bpm: 76, status: "ensaiada", posicaoFila: null, links: { youtube: "#", letra: "#" } },
+  { id: "s3", titulo: "Ousado Amor", vocalistaId: "p3", tom: "A", bpm: null, status: "pendente", posicaoFila: 1, links: { youtube: "#", spotify: "#", letra: "#" } },
+  { id: "s4", titulo: "Tua Graça Me Basta", vocalistaId: "p1", tom: "E", bpm: 68, status: "ensaiada", posicaoFila: null, links: { youtube: "#", spotify: "#", cifra: "#" } },
+  { id: "s5", titulo: "Deus de Promessas", vocalistaId: "p4", tom: "C", bpm: 130, status: "pendente", posicaoFila: 2, links: { youtube: "#", letra: "#" } },
+  { id: "s6", titulo: "Oceanos", vocalistaId: "p3", tom: "D", bpm: null, status: "pendente", posicaoFila: 3, links: { youtube: "#", spotify: "#", letra: "#", cifra: "#" } },
+  { id: "s7", titulo: "Lugar Secreto", vocalistaId: "p5", tom: "G", bpm: 64, status: "ensaiada", posicaoFila: null, links: { spotify: "#", letra: "#" } },
+  { id: "s8", titulo: "Rendido Estou", vocalistaId: "p2", tom: "B", bpm: null, status: "pendente", posicaoFila: 4, links: { youtube: "#" } },
 ];
 
 export const eventos: Evento[] = [

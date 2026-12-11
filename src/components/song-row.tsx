@@ -24,6 +24,7 @@ export function SongRow({ musica, vocalista, posicao, mostrarStatus = true }: So
         <span className="block truncate font-semibold">{musica.titulo}</span>
         <span className="block text-[13px] text-muted">
           Vocal: {vocalista} · Tom {musica.tom}
+          {musica.bpm && ` · ${musica.bpm} BPM`}
         </span>
       </div>
       {mostrarStatus && <StatusChip status={musica.status} />}

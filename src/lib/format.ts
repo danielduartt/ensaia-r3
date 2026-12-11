@@ -29,3 +29,7 @@ export function dataPorExtenso(d: Date): string {
 export function nomeDoTipo(tipo: "ensaio" | "apresentacao"): string {
   return tipo === "ensaio" ? "Ensaio" : "Apresentação";
 }
+
+export function formatarBpm(bpm: number | null): string {
+  return bpm ? `${bpm} BPM` : "A definir";
+}

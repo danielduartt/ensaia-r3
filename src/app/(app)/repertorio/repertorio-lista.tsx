@@ -8,6 +8,7 @@ import { SongRow } from "@/components/song-row";
 import { StatusChip } from "@/components/ui/chips";
 import { EmptyState } from "@/components/ui/empty-state";
 import { Segmented } from "@/components/ui/segmented";
+import { formatarBpm } from "@/lib/format";
 
 type Filtro = "todas" | "pendente" | "ensaiada";
 
@@ -74,6 +75,7 @@ export function RepertorioLista({ musicas, nomes }: Props) {
                     <th className="px-4 py-3 font-semibold">Música</th>
                     <th className="px-4 py-3 font-semibold">Vocalista</th>
                     <th className="px-4 py-3 font-semibold">Tom</th>
+                    <th className="px-4 py-3 font-semibold">BPM</th>
                     <th className="px-4 py-3 font-semibold">Status</th>
                   </tr>
                 </thead>
@@ -87,6 +89,7 @@ export function RepertorioLista({ musicas, nomes }: Props) {
                       </td>
                       <td className="px-4 py-3 text-muted">{nomes[m.vocalistaId] ?? "—"}</td>
                       <td className="px-4 py-3 text-muted">{m.tom}</td>
+                      <td className={`px-4 py-3 text-muted ${m.bpm ? "" : "italic opacity-70"}`}>{formatarBpm(m.bpm)}</td>
                       <td className="px-4 py-3">
                         <StatusChip status={m.status} />
                       </td>

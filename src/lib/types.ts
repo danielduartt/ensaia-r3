@@ -12,6 +12,7 @@ export interface Musica {
   titulo: string;
   vocalistaId: string;
   tom: string;
+  bpm: number | null;
   status: StatusMusica;
   posicaoFila: number | null;
   links: {

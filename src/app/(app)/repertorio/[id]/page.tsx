@@ -8,6 +8,7 @@ import { EmptyState } from "@/components/ui/empty-state";
 import { PageSkeleton } from "@/components/ui/page-skeleton";
 import { SectionTitle } from "@/components/ui/section-title";
 import { getEventosDaMusica, getMembro, getMusica } from "@/lib/data";
+import { formatarBpm } from "@/lib/format";
 
 const nomesDosLinks = [
   { chave: "youtube", rotulo: "YouTube" },
@@ -46,7 +47,7 @@ async function MusicaDetalhe({ params }: { params: Params }) {
         {musica.posicaoFila !== null && <span className="text-[13px] text-muted">na fila, posição {musica.posicaoFila}</span>}
       </div>
 
-      <div className="mt-4 grid grid-cols-2 gap-3 rounded-2xl border border-line bg-card p-4">
+      <div className="mt-4 grid grid-cols-2 gap-3 rounded-2xl border border-line bg-card p-4 lg:grid-cols-3">
         <div>
           <span className="text-[13px] text-muted">Vocalista principal</span>
           <p className="font-semibold">{vocalista?.nome ?? "—"}</p>
@@ -54,6 +55,10 @@ async function MusicaDetalhe({ params }: { params: Params }) {
         <div>
           <span className="text-[13px] text-muted">Tom</span>
           <p className="font-semibold">{musica.tom}</p>
+        </div>
+        <div>
+          <span className="text-[13px] text-muted">Andamento</span>
+          <p className={musica.bpm ? "font-semibold" : "font-semibold text-muted italic"}>{formatarBpm(musica.bpm)}</p>
         </div>
       </div>
 
