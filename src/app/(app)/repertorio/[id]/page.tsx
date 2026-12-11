@@ -7,7 +7,7 @@ import { StatusChip } from "@/components/ui/chips";
 import { EmptyState } from "@/components/ui/empty-state";
 import { PageSkeleton } from "@/components/ui/page-skeleton";
 import { SectionTitle } from "@/components/ui/section-title";
-import { getEventosDaMusica, getMembro, getMusica } from "@/lib/data";
+import { getEventosDaMusica, getPessoa, getMusica } from "@/lib/data";
 import { formatarBpm } from "@/lib/format";
 
 const nomesDosLinks = [
@@ -37,7 +37,7 @@ async function MusicaDetalhe({ params }: { params: Params }) {
   const musica = await getMusica(id);
   if (!musica) notFound();
 
-  const [vocalista, eventos] = await Promise.all([getMembro(musica.vocalistaId), getEventosDaMusica(musica.id)]);
+  const [vocalista, eventos] = await Promise.all([getPessoa(musica.vocalistaId), getEventosDaMusica(musica.id)]);
 
   return (
     <>

@@ -7,7 +7,7 @@ import { SectionTitle } from "@/components/ui/section-title";
 import {
   getEscalasDoMembro,
   getFila,
-  getMembro,
+  getPessoa,
   getProximoEvento,
   getUsuarioAtual,
 } from "@/lib/data";
@@ -27,7 +27,7 @@ export default async function InicioPage() {
   const topoDaFila = await Promise.all(
     fila.slice(0, 3).map(async (musica) => ({
       musica,
-      vocalista: (await getMembro(musica.vocalistaId))?.nome ?? "—",
+      vocalista: (await getPessoa(musica.vocalistaId))?.nome ?? "—",
     })),
   );
 

@@ -7,28 +7,35 @@ export interface Ministerio {
   nome: string;
 }
 
+export interface Pessoa {
+  id: string;
+  nome: string;
+}
+
+export interface Membro {
+  ministerioId: string;
+  pessoaId: string;
+  papel: Papel;
+  funcoes: string[];
+  bloqueado: boolean;
+}
+
 export interface Musica {
   id: string;
+  ministerioId: string;
   titulo: string;
   vocalistaId: string;
   tom: string;
   bpm: number | null;
   status: StatusMusica;
   posicaoFila: number | null;
+  arquivadaEm: string | null;
   links: {
     youtube?: string;
     spotify?: string;
     letra?: string;
     cifra?: string;
   };
-}
-
-export interface Membro {
-  id: string;
-  nome: string;
-  funcoes: string[];
-  papel: Papel;
-  bloqueado: boolean;
 }
 
 export interface Participante {
@@ -38,6 +45,7 @@ export interface Participante {
 
 export interface Evento {
   id: string;
+  ministerioId: string;
   tipo: TipoEvento;
   data: string;
   hora: string;

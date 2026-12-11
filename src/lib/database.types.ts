@@ -219,6 +219,7 @@ export type Database = {
       }
       musicas: {
         Row: {
+          arquivada_em: string | null
           bpm: number | null
           created_at: string
           id: string
@@ -235,6 +236,7 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          arquivada_em?: string | null
           bpm?: number | null
           created_at?: string
           id?: string
@@ -250,6 +252,7 @@ export type Database = {
           vocalista_id?: string | null
         }
         Update: {
+          arquivada_em?: string | null
           bpm?: number | null
           created_at?: string
           id?: string
