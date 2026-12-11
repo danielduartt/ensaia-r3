@@ -13,6 +13,12 @@
   --accent: #3347d4;
   --on-accent: #ffffff;
   --accent-soft: #e8ebfc;
+  --warn: #7a4e00;
+  --warn-soft: #ffefcf;
+  --ok: #1c6636;
+  --ok-soft: #dff3e5;
+  --info: #0b6e64;
+  --info-soft: #ddf3ef;
 }
 
 /* Paleta do tema escuro */
@@ -25,6 +31,12 @@
   --accent: #95a1ff;
   --on-accent: #0e1322;
   --accent-soft: #222b57;
+  --warn: #ffd27a;
+  --warn-soft: #3b2d10;
+  --ok: #85e0a6;
+  --ok-soft: #123522;
+  --info: #6bdacb;
+  --info-soft: #123a36;
 }
 
 /* Transforma as variáveis em classes do Tailwind: bg-card, text-muted, border-line... */
@@ -39,6 +51,12 @@
   --color-accent-soft: var(--accent-soft);
   --font-sans: var(--font-jakarta);
   --font-display: var(--font-sora);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
 }
 
 body {
