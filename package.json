@@ -6,8 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
-  },
+    "lint": "eslint",
+    "gen:types": "supabase gen types typescript --remote=utlqqmhlxkygfhsobius > src/lib/database.types.ts"
+},
   "dependencies": {
     "clsx": "^2.1.1",
     "lucide-react": "^1.90.0",
@@ -23,6 +24,7 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
+    "supabase": "^3.6.0",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   }
