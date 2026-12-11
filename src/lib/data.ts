@@ -42,3 +42,28 @@ export async function getEscalasDoMembro(membroId: string) {
   const proximos = await getProximosEventos();
   return proximos.filter((e) => e.participantes.some((p) => p.membroId === membroId));
 }
+
+export async function getMusicas() {
+  return [...musicas].sort((a, b) => a.titulo.localeCompare(b.titulo, "pt-BR"));
+}
+
+export async function getMembros() {
+  return membros;
+}
+
+export async function getNomesDosMembros() {
+  return Object.fromEntries(membros.map((m) => [m.id, m.nome])) as Record<string, string>;
+}
+
+export async function getEventos() {
+  return [...eventos].sort((a, b) => (a.data + a.hora).localeCompare(b.data + b.hora));
+}
+
+export async function getEvento(id: string) {
+  return eventos.find((e) => e.id === id);
+}
+
+export async function getEventosDaMusica(musicaId: string) {
+  const todos = await getEventos();
+  return todos.filter((e) => e.musicaIds.includes(musicaId));
+}

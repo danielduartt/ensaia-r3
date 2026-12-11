@@ -4,9 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { navItems } from "@/components/nav-items";
 
-export function BottomNav() {
-  const pathname = usePathname();
-
+export function BottomNav({ pathname = "" }: { pathname?: string }) {
   return (
     <nav aria-label="Principal" className="grid grid-cols-5 border-t border-line bg-card px-1 pt-1 pb-2 lg:hidden">
       {navItems.map(({ href, label, icon: Icon }) => {
@@ -27,4 +25,9 @@ export function BottomNav() {
       })}
     </nav>
   );
+}
+
+export function BottomNavAtual() {
+  const pathname = usePathname();
+  return <BottomNav pathname={pathname} />;
 }

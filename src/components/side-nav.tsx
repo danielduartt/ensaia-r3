@@ -5,9 +5,7 @@ import { usePathname } from "next/navigation";
 import { Music } from "lucide-react";
 import { navItems } from "@/components/nav-items";
 
-export function SideNav() {
-  const pathname = usePathname();
-
+export function SideNav({ pathname = "" }: { pathname?: string }) {
   return (
     <aside className="hidden w-64 shrink-0 flex-col border-r border-line bg-card p-4 lg:flex">
       <div className="mb-8 flex items-center gap-3 px-2">
@@ -36,4 +34,9 @@ export function SideNav() {
       </nav>
     </aside>
   );
+}
+
+export function SideNavAtual() {
+  const pathname = usePathname();
+  return <SideNav pathname={pathname} />;
 }
